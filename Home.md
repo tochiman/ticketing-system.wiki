@@ -53,6 +53,27 @@
 |backend|python(FastAPI)|TBD||
 |DB|MariaDB|TBD||
 |environment|docker|TBD|Using devcontainer|
+## 担当者と役割
+### リーダー
+| 担当者 | 役割 |
+| --- | --- |
+| @tochiman | Githubのセッティング、タスク管理、　タスク補助|
+
+### お店側機能チーム
+| 担当者 | 役割 |
+| --- | --- |
+| @ghm20020  | `frontend` |
+| @JunFujik  | `frontend` |
+| @kknmt | `backend` |
+| @k175jp |  `backend` |
+
+## 客側機能開発チーム
+| 担当者 | 役割 |
+| --- | --- |
+| @R4iw3r103  | `frontend` |
+| @Cartilage100  | `frontend` |
+| @toui  | `backend`|
+| @TKosei |  `backend`|
 
 ## 開発規則
 開発に関する決まり事について記載しています。**collaboratorの方々は必ずご確認ください。**
