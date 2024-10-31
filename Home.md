@@ -1,8 +1,8 @@
 # 目次
-1. [これは何？](https://github.com/tochiman/ticketing-system/wiki/Home/_edit#1-%E3%81%93%E3%82%8C%E3%81%AF%E4%BD%95)
-2. [どうやって使うの？](https://github.com/tochiman/ticketing-system/wiki/Home/_edit#2-%E3%81%A9%E3%81%86%E3%82%84%E3%81%A3%E3%81%A6%E4%BD%BF%E3%81%86%E3%81%AE)
-3. [機能一覧](https://github.com/tochiman/ticketing-system/wiki/Home/_edit#3-%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7)
-4. [開発について](https://github.com/tochiman/ticketing-system/wiki/Home/_edit#3-%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7)
+1. [これは何？](https://github.com/tochiman/ticketing-system/wiki#1-%E3%81%93%E3%82%8C%E3%81%AF%E4%BD%95)
+2. [どうやって使うの？](https://github.com/tochiman/ticketing-system/wiki#2-%E3%81%A9%E3%81%86%E3%82%84%E3%81%A3%E3%81%A6%E4%BD%BF%E3%81%86%E3%81%AE)
+3. [機能一覧](https://github.com/tochiman/ticketing-system/wiki#3-%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7)
+4. [開発について](https://github.com/tochiman/ticketing-system/wiki#3-%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7)
 
 
 # 1. これは何？
