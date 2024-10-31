@@ -44,6 +44,15 @@
 - 購入されたら通知する機能(Webhook, mail)
 
 # 4. 開発について
+## 使用技術
+|kind|lang|version|remark|
+|---|---|---|---|
+|frontend|Svelte|TBD||
+|QRCode|svelte-qrcode|TBF|[reference](https://github.com/kofkuiper/svelte-scan-qrcode?tab=readme-ov-file)|
+|backend|python(FastAPI)|TBD||
+|DB|MariaDB|TBD||
+|environment|docker|TBD|Using devcontainer|
+
 開発に関する決まり事について記載しています。**collaboratorの方々は必ずご確認ください。**
 
 [開発について](https://github.com/tochiman/ticketing-system/wiki/%E9%96%8B%E7%99%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
