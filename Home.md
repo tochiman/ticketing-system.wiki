@@ -2,7 +2,7 @@
 1. [これは何？](https://github.com/tochiman/ticketing-system/wiki#1-%E3%81%93%E3%82%8C%E3%81%AF%E4%BD%95)
 2. [どうやって使うの？](https://github.com/tochiman/ticketing-system/wiki#2-%E3%81%A9%E3%81%86%E3%82%84%E3%81%A3%E3%81%A6%E4%BD%BF%E3%81%86%E3%81%AE)
 3. [機能一覧](https://github.com/tochiman/ticketing-system/wiki#3-%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7)
-4. [開発について](https://github.com/tochiman/ticketing-system/wiki#3-%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7)
+4. [開発について](https://github.com/tochiman/ticketing-system/wiki#4-%E9%96%8B%E7%99%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 
 # 1. これは何？
@@ -17,6 +17,7 @@
 3. 店舗ごとにそれぞれ商品を登録(商品名、値段、概要、写真、アレルギー、サイズ(S,M,L)、カテゴリ、在庫数)
 4. もし、購入されたら通知される。
 5. 受け取りに来た客が提示するQRコードを専用のページから読み取る。
+
 ## 客側
 1. アカウント新規作成orログインする
 2. メインメニューにはマップから店舗のピンが立っており、任意の店舗を選択
@@ -53,6 +54,7 @@
 |DB|MariaDB|TBD||
 |environment|docker|TBD|Using devcontainer|
 
+## 開発規則
 開発に関する決まり事について記載しています。**collaboratorの方々は必ずご確認ください。**
 
 [開発について](https://github.com/tochiman/ticketing-system/wiki/%E9%96%8B%E7%99%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
