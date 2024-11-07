@@ -10,6 +10,9 @@
 - このシステムを活用することで発券による混雑を緩和して、商品ごとの購入に関する統計をデジタルデータとして確認しやすくなります。
 - 統計機能により商品ごとの購入数などの分析ができます。
 
+> [!TIP]
+> ここで言う、店舗側は「本システムを利用してサービスを提供する側」、利用者側は「サービスを利用して購入等行為を行う側」という意味です。
+
 # 2. どうやって使うの？
 ## 店舗側
 1. 組織の作成
@@ -18,7 +21,7 @@
 4. もし、購入されたら通知される。
 5. 受け取りに来た客が提示するQRコードを専用のページから読み取る。
 
-## 客側
+## 利用者側
 1. アカウント新規作成orログインする
 2. メインメニューにはマップから店舗のピンが立っており、任意の店舗を選択
 3. 店舗ごとのメニューから任意の商品をカートに追加
@@ -31,6 +34,8 @@
 構築方法については[こちら](https://github.com/tochiman/ticketing-system/wiki/%E6%A7%8B%E7%AF%89%E6%96%B9%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)をご参照ください。
 
 # 3. 機能一覧
+## 店舗側機能
+## 利用者側機能
 - オンライン決済機能(代理店未定)
 - 組織機能により、複数店舗に対応
 - テンプレート機能(複数店舗を経営しているお店などで同じ商品を登録しやすくする)
@@ -52,7 +57,7 @@
 |kind|lang|version|remark|
 |---|---|---|---|
 |frontend|Svelte|TBD||
-|QRCode|svelte-qrcode|TBF|[reference](https://github.com/kofkuiper/svelte-scan-qrcode?tab=readme-ov-file)|
+|QRCode|svelte-qrcode|TBD|[reference](https://github.com/kofkuiper/svelte-scan-qrcode?tab=readme-ov-file)|
 |backend|python(FastAPI)|TBD||
 |DB|MariaDB|TBD||
 |environment|docker|TBD|Using devcontainer|
@@ -62,7 +67,7 @@
 | --- | --- |
 | @tochiman | Githubのセッティング、タスク管理、　タスク補助|
 
-### お店側機能チーム
+### 店側機能チーム
 | 担当者 | 役割 |
 | --- | --- |
 | @ghm20020  | `frontend` |
@@ -70,7 +75,7 @@
 | @kknmt | `backend` |
 | @k175jp |  `backend` |
 
-## 客側機能開発チーム
+## 利用者側機能開発チーム
 | 担当者 | 役割 |
 | --- | --- |
 | @R4iw3r103  | `frontend` |
